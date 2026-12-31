@@ -64,3 +64,11 @@ table{width:100%;border-collapse:collapse;font-size:13px}th{text-align:left;colo
 .pill{padding:2px 8px;border-radius:99px;background:var(--soft);font-size:12px}.pill.Met{background:#dcf5ea;color:#0f6b45}.pill.Partial{background:#fff1d6;color:#8a5300}.pill.Missed{background:#fde2e2;color:#a12626}
 .status{text-align:center;color:var(--mute);font-size:12px}
 @media(max-width:900px){.wide{grid-template-columns:1fr}}@media(max-width:800px){.content{margin-left:0}}
+main.auth{display:grid;grid-template-columns:1fr 1fr;min-height:100dvh;max-width:none;margin:0;padding:0}
+.auth .auth-brand{display:flex;flex-direction:column;justify-content:space-between;margin:0;border:0;border-radius:0;padding:48px;color:#fff;background:linear-gradient(145deg,#17143a,#4f39c9 60%,#8b5cf6)}
+.auth-brand b{font-size:1.3rem}
+.auth-brand h1{font-size:clamp(1.8rem,3.5vw,3rem);line-height:1.15;max-width:14ch}
+.auth-brand ul{list-style:none;padding:0}
+.auth-brand li{border-color:#ffffff26;padding:10px 0}
+.auth-form{display:grid;place-items:center;padding:24px;background:#fff}
+@media(max-width:800px){main.auth{grid-template-columns:1fr}.auth .auth-brand{padding:28px 20px;gap:16px}}
