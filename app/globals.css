@@ -73,3 +73,14 @@ main.auth{display:grid;grid-template-columns:1fr 1fr;min-height:100dvh;max-width
 .auth-form{display:grid;place-items:center;padding:24px;background:#fff}
 @media(max-width:800px){main.auth{grid-template-columns:1fr}.auth .auth-brand{padding:28px 20px;gap:16px}}
 .logo{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:8px}
+.content>header{display:flex;justify-content:flex-end;align-items:center;gap:12px;width:100%}
+.content>header>span{margin-right:auto}
+.push{display:inline-flex;align-items:center;gap:8px}
+.push small{color:var(--mute)}
+.push .bell{width:36px;height:36px;padding:0;display:grid;place-items:center;border-radius:50%;background:transparent;color:#6d4ce8;border:1.5px solid #6d4ce8}
+.push .bell:hover,.push .bell.on{background:#f0ecff}
+.content>header .push{order:1}
+.content>header>:last-child{order:2}
+.content>header>span:first-child:not(.push){margin-right:auto}
+.content>header>span.push{margin:0 0 0 auto;font-size:13px}
+.content>header>span:not(.push){margin-right:auto}
