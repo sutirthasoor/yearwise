@@ -4,10 +4,13 @@ import { NAV } from "@/lib/modules";
 import Push from "./push";
 import Nav from "./nav";
 import "./globals.css";
+import { Poppins } from "next/font/google";
+
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-poppins" });
 export const metadata = { title: "Yearwise 2027", appleWebApp: { capable: true }, icons: { icon: "/logo.png", apple: "/192.png" } };
 export default async function Layout({ children }: { children: React.ReactNode }) {
   const { userId } = await auth();
-  return <html lang="en"><body><ClerkProvider>
+  return <html lang="en"><body className={poppins.variable}><ClerkProvider>
     {userId ? <><Nav pages={NAV} /><div className="content"><header><Push /><UserButton /></header><main>{children}</main></div></>
       : <main className="auth">
     <section className="auth-brand">

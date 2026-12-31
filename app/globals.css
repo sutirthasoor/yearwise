@@ -84,3 +84,4 @@ main.auth{display:grid;grid-template-columns:1fr 1fr;min-height:100dvh;max-width
 .content>header>span:first-child:not(.push){margin-right:auto}
 .content>header>span.push{margin:0 0 0 auto;font-size:13px}
 .content>header>span:not(.push){margin-right:auto}
+.body,body *{font-family:var(--font-poppins),system-ui,sans-serif}
