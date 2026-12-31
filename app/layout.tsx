@@ -11,7 +11,7 @@ export default async function Layout({ children }: { children: React.ReactNode }
     {userId ? <><Nav pages={NAV} /><div className="content"><header><span>Plan it. Do it. Log it.</span><Push /><UserButton /></header><main>{children}</main></div></>
       : <main className="auth">
     <section className="auth-brand">
-      <b>Yearwise 2027</b>
+      <b><img src="/logo.png" alt="" className="logo" />Yearwise 2027</b>
       <div>
         <h1>Turn one big goal into today’s small step.</h1>
         <ul>
