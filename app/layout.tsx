@@ -4,14 +4,14 @@ import { NAV } from "@/lib/modules";
 import Push from "./push";
 import Nav from "./nav";
 import "./globals.css";
-export const metadata = { title: "Yearwise 2027", appleWebApp: { capable: true }, icons: { apple: "/192.png" } };
+export const metadata = { title: "Yearwise 2027", appleWebApp: { capable: true }, icons: { icon: "/logo.png", apple: "/192.png" } };
 export default async function Layout({ children }: { children: React.ReactNode }) {
   const { userId } = await auth();
   return <html lang="en"><body><ClerkProvider>
-    {userId ? <><Nav pages={NAV} /><div className="content"><header><span>Plan it. Do it. Log it.</span><Push /><UserButton /></header><main>{children}</main></div></>
+    {userId ? <><Nav pages={NAV} /><div className="content"><header><Push /><UserButton /></header><main>{children}</main></div></>
       : <main className="auth">
     <section className="auth-brand">
-      <b><img src="/logo.png" alt="" className="logo" />Yearwise 2027</b>
+      <b><img src="/logo.png" alt="" className="logo" />Yearwise</b>
       <div>
         <h1>Turn one big goal into today’s small step.</h1>
         <ul>
