@@ -1,1 +1,25 @@
-{"name":"yearwise","private":true,"scripts":{"dev":"next dev","build":"next build","start":"next start"},"dependencies":{"@clerk/nextjs":"^7.0.0","@neondatabase/serverless":"^1.0.0","lucide-react":"^1.98.0","next":"^15.5.9","react":"^19.1.0","react-dom":"^19.1.0","web-push":"^3.6.7"},"devDependencies":{"@types/node":"^22","@types/react":"^19","@types/web-push":"^3","typescript":"^5"}}
+{
+  "name": "yearwise",
+  "private": true,
+  "scripts": {
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start"
+  },
+  "dependencies": {
+    "@clerk/nextjs": "^7.0.0",
+    "@neondatabase/serverless": "^1.0.0",
+    "lucide-react": "^1.98.0",
+    "next": "^15.5.9",
+    "node-fetch": "^3.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/web-push": "^3",
+    "typescript": "^5"
+  }
+}
